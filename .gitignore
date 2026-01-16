@@ -1,0 +1,56 @@
+# =========================
+# ENVIRONMENT VARIABLES
+# =========================
+.env
+.env.*
+*.env
+**/.env
+**/.env.*
+
+# =========================
+# GO BUILD FILES
+# =========================
+bin/
+dist/
+build/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.out
+
+# =========================
+# GO CACHE & TEMP
+# =========================
+/tmp/
+*.log
+*.tmp
+
+# =========================
+# EDITOR & OS FILES
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+.DS_Store
+Thumbs.db
+
+# =========================
+# TEST & DEBUG
+# =========================
+coverage.out
+*.test
+
+# =========================
+# SECRETS & KEYS (EXTRA SAFE)
+# =========================
+*.key
+*.pem
+*.crt
+*.pfx
+*.keystore
+secrets/
+credentials/
