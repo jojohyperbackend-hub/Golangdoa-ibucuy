@@ -1,4 +1,4 @@
-# doa-ibucuy
+# Golangdoa-ibucuy
 
 Project **Golangdoa-ibucuy** adalah  sample project testing dengan **Golang + MariaDB** untuk belajar gimana cara konnek database MariaDB dengan Go
 
@@ -205,7 +205,7 @@ Response:
 
 ## ✅ Kesimpulan
 
-Project **doa-ibucuy** cocok untuk:
+Project **Golangdoa-ibucuy** cocok untuk:
 - Belajar Golang + MariaDB
 - Test koneksi database
 - Contoh arsitektur MVP sederhana
@@ -213,5 +213,5 @@ Project **doa-ibucuy** cocok untuk:
 
 ---
 
-🚀 Selamat ngoding. Semoga doa ibu selalu nyertai cuy 🙏
+🚀 Selamat nyoba cuy ini langsung bisa di run
 
